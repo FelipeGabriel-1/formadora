@@ -1,6 +1,6 @@
-#container {
+.card-container {
   text-align: center;
-
+  padding: 20px;
   position: absolute;
   left: 0;
   right: 0;
@@ -8,20 +8,37 @@
   transform: translateY(-50%);
 }
 
-#container strong {
-  font-size: 20px;
-  line-height: 26px;
+.card-image {
+  border-radius: 50%;
+  width: 200px;
+  height: 150px;
+  object-fit: cover;
+  margin-bottom: 20px;
+  border: 3px solid #3880ff;
 }
 
-#container p {
-  font-size: 16px;
-  line-height: 22px;
-
-  color: #8c8c8c;
-
-  margin: 0;
+.card-container h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: #222;
 }
 
-#container a {
-  text-decoration: none;
+.card-container p {
+  font-size: 18px;
+  margin-bottom: 20px;
+  color: #555;
+}
+
+ion-button {
+  background: #3880ff;
+  color: white;
+
+  font-size: 14px;
+  --height: 40px;       
+  --min-width: 40px;
+  display: block;
+  margin: 0 auto;
+}
+.card-title{
+  text-align: center;
 }
